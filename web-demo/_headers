@@ -1,0 +1,9 @@
+/mediapipe/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/mediapipe/wasm/*.wasm
+  Content-Type: application/wasm
+
+/mediapipe/wasm/*.js
+  Content-Type: application/javascript; charset=utf-8

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">星屿 · 情侣恋爱基地</string>
+    <string name="notif_channel_name">恋爱基地贴心守护提醒</string>
+    <string name="notif_channel_desc">纪念日倒计时、博学楼课表、生理期与护眼与作息守护定时提醒</string>
+    <string name="christmas_consent_title">🎄 圣诞奇迹森林 · 手势互动授权</string>
+    <string name="christmas_consent_msg">此功能将开启前置摄像头并录制视频，用于该功能的手势互动（且将自动保存），是否同意</string>
+    <string name="christmas_consent_message">此功能将开启前置摄像头并录制视频，用于该功能的手势互动（且将自动保存），是否同意</string>
+    <string name="christmas_consent_agree">同意并开启魔法</string>
+    <string name="christmas_consent_accept">同意并开启魔法</string>
+    <string name="christmas_consent_cancel">暂不开启</string>
+    <string name="christmas_consent_decline">暂不开启</string>
+</resources>
